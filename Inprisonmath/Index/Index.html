@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InprisonMath</title>
+<link rel="icon" href="./assets/Images/Icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="main-layout">
+
+  <div class="leaderboard">
+    <h2>🏆 LEADERBOARD</h2>
+    <div id="rankingList"></div>
+  </div>
+
+  <div class="container">
+
+    <div id="startScreen">
+
+      <div class="topbar">
+        <div class="tags">
+          <div class="tag">🎯 Matemática</div>
+          <div class="tag">⚡ Raciocínio</div>
+          <div class="tag">🌎 Inglês</div>
+        </div>
+
+        <button onclick="toggleSettings()">⚙ Configurações</button>
+      </div>
+
+      <div id="settingsPanel" class="settings">
+
+        <div class="setting-card">
+  <h3>Sobre</h3>
+  <p>InprisonMath v1.0</p>
+  <p>▶ Projeto educacional de matemática e inglês.</p>
+  <p>❤ Desenvolvido por alunos da Univem.</p>
+</div>
+
+        <div class="setting-card">
+  <h3>Dados</h3>
+  <button onclick="clearPlayerData()">Limpar dados salvos</button>
+</div>
+
+        <div class="setting-card">
+          <h3>Tema</h3>
+          <button onclick="enableDarkMode()">Dark Mode</button>
+          <button onclick="enableLightMode()">Light Mode</button>
+        </div>
+
+        <div class="setting-card">
+          <h3>Dificuldade</h3>
+          <select id="difficulty">
+            <option value="easy">Fácil</option>
+            <option value="medium">Médio</option>
+            <option value="hard">Difícil</option>
+          </select>
+        </div>
+
+        <div class="setting-card">
+          <h3>Tempo</h3>
+          <select id="timeSelect">
+            <option value="20">20 segundos</option>
+            <option value="15">15 segundos</option>
+            <option value="10">10 segundos</option>
+          </select>
+        </div>
+
+        <div class="setting-card">
+          <h3>Áudio</h3>
+          <button onclick="toggleSound()" id="soundBtn">🔊 Som ligado</button>
+        </div>
+
+        <label class="volume-label">Volume:</label>
+
+        <input
+        type="range"
+        id="volumeControl"
+        min="0"
+        max="100"
+        value="30"
+        oninput="changeVolume(this.value)"
+>
+      </div>
+
+      <h1 class="title">INPRISONMATH</h1>
+
+      <p class="subtitle">
+        Um jogo educativo moderno criado para ensinar matemática e inglês de forma divertida.
+      </p>
+
+      <div class="instructions">
+  <p>🎮 Responda antes do tempo acabar.</p>
+  <p>⚡ Quanto mais rápido responder, mais pontos ganha.</p>
+  <p>🏆 Complete todas as rodadas e veja seu desempenho final.</p>
+</div>
+
+      <input type="text" id="playerName" placeholder="Digite seu nome...">
+
+      <button onclick="startGame()">COMEÇAR</button>
+
+    </div>
+
+    <div id="gameScreen" style="display:none;">
+
+      <div class="hud">
+        <div>Jogador: <span id="hudPlayer"></span></div>
+        <div>Pontos: <span id="hudPoints">0</span></div>
+        <div>Tempo: <span id="hudTime">20</span></div>
+      </div>
+
+      <button class="exit-btn" onclick="goToMenu()">
+    ⬅ Voltar ao menu
+    </button>
+
+      <div class="progress-container">
+        <div id="progressBar"></div>
+      </div>
+
+      <div id="questionBox"></div>
+
+      <div id="answersBox"></div>
+
+    </div>
+
+    <div id="finalScreen" style="display:none;">
+
+      <h2>🏆 GAME OVER</h2>
+
+      <p id="finalPlayer"></p>
+      <p id="finalScore"></p>
+      <p id="finalPerformance"></p>
+      <div id="achievementsBox"></div>
+      <div id="teacherSummary"></div>
+      <button onclick="copyResult()">
+        📋 Copiar resultado
+        </button>
+        <button onclick="downloadResult()">
+        💾 Baixar resultado
+    </button>
+
+
+      <button onclick="restartGame()">JOGAR NOVAMENTE</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="audio.js"></script>
+<script src="score.js"></script>
+<script src="ui.js"></script>
+<script src="ranking.js"></script>
+<script src="timer.js"></script>
+<script src="game.js"></script>
+
+</body>
+</html>
