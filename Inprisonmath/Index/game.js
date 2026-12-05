@@ -7,6 +7,33 @@ let wrongAnswers = 0;
 
 function startGame(){
 
+function startGame(){
+
+    player = document
+        .getElementById('playerName')
+        .value.trim();
+
+    if(player === ''){
+        alert('Digite seu nome...');
+        return;
+    }
+
+    localStorage.setItem(
+        'inprisonPlayerName', player
+    );
+
+    let gamesPlayed = Number(
+        localStorage.getItem('inprisonGames')
+    ) || 0;
+
+    gamesPlayed++;
+
+    localStorage.setItem(
+        'inprisonGames', gamesPlayed
+    );
+
+}
+
 player =
 document.getElementById('playerName').value;
 
