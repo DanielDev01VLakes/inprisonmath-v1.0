@@ -2,7 +2,7 @@ let soundEnabled = true;
 
 const menuMusic =
 new Audio(
-'assets/music/menu.mp3'
+'assets/music/Menu.mp3'
 );
 
 const backgroundMusic =
