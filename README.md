@@ -12,8 +12,9 @@
     English and gamification.
   </p>
 
-  ![Version](https://img.shields.io/badge/version-1.0-orange?style=for-the-badge)
-  ![Status](https://img.shields.io/badge/status-in_development-blue?style=for-the-badge)
+  ![Version](https://img.shields.io/badge/version-1.1.0-blue)
+  ![QA Tests](https://img.shields.io/badge/QA%20tests-20%2F20%20passed-brightgreen)
+  ![Status](https://img.shields.io/badge/status-stable-brightgreen)
   ![Platform](https://img.shields.io/badge/platform-web-181717?style=for-the-badge)
 
   ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
