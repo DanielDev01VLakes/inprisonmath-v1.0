@@ -7,14 +7,12 @@ let wrongAnswers = 0;
 
 function startGame(){
 
-function startGame(){
-
     player = document
         .getElementById('playerName')
         .value.trim();
 
     if(player === ''){
-        alert('Digite seu nome...');
+        alert('👇 Digite seu nome...');
         return;
     }
 
@@ -32,63 +30,33 @@ function startGame(){
         'inprisonGames', gamesPlayed
     );
 
-}
+    document.getElementById('startScreen')
+        .style.display = 'none';
 
-player =
-document.getElementById('playerName').value;
+    document.getElementById('gameScreen')
+        .style.display = 'block';
 
-localStorage.setItem('inprisonPlayerName', player);
+    document.getElementById('hudPlayer')
+        .innerText = player;
 
-let gamesPlayed =
-Number(
-localStorage.getItem(
-'inprisonGames'
-)
-) || 0;
+    rounds = 0;
+    points = 0;
+    correctAnswers = 0;
+    wrongAnswers = 0;
 
-gamesPlayed++;
+    document.getElementById('hudPoints')
+        .innerText = points;
 
-localStorage.setItem(
-'inprisonGames',
-gamesPlayed
-);
+    updateRanking();
 
-if(player.trim() === ''){
+    generateQuestion();
 
-alert('👇 Digite seu nome...');
-return;
+    stopMenuMusic();
 
-}
-
-document.getElementById('startScreen')
-.style.display = 'none';
-
-document.getElementById('gameScreen')
-.style.display = 'block';
-
-document.getElementById('hudPlayer')
-.innerText = player;
-
-rounds = 0;
-
-points = 0;
-
-correctAnswers = 0;
-
-wrongAnswers = 0;
-
-document.getElementById('hudPoints')
-.innerText = points;
-
-updateRanking();
-
-generateQuestion();
-
-stopMenuMusic();
-
-startMusic();
+    startMusic();
 
 }
+
 
 function generateQuestion(){
 
