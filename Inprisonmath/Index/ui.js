@@ -275,8 +275,12 @@ return;
 
 }
 
-clearInterval(timer);
+gameActive = false;
 
+clearInterval(timer);
+clearTimeout(questionTimeout);
+
+questionTimeout = null;
 document.getElementById('gameScreen')
 .style.display='none';
 
