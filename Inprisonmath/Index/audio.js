@@ -18,6 +18,26 @@ menuMusic.volume = 0.30;
 
 backgroundMusic.volume = 0.25;
 
+
+function startMenuMusic(){
+
+    if(!soundEnabled) return;
+
+    backgroundMusic.pause();
+    backgroundMusic.currentTime = 0;
+
+    menuMusic.play()
+        .catch(()=>{});
+
+}
+
+function stopMenuMusic(){
+
+    menuMusic.pause();
+    menuMusic.currentTime = 0;
+
+}
+
 function startMusic(){
 
     if(!soundEnabled) return;
@@ -37,51 +57,14 @@ function startMusic(){
         .catch(()=>{});
 
 }
-function stopMenuMusic(){
-
-menuMusic.pause();
-
-menuMusic.currentTime = 0;
-
-}
-
-function startMusic(){
-
-if(!soundEnabled) return;
-
-menuMusic.pause();
-
-menuMusic.currentTime = 0;
-
-backgroundMusic.volume = 0;
-
-backgroundMusic.play()
-.catch(()=>{});
-
-let fade = setInterval(()=>{
-
-if(backgroundMusic.volume < 0.25){
-
-backgroundMusic.volume += 0.05;
-
-}
-else{
-
-clearInterval(fade);
-
-}
-
-},150);
-
-}
 
 function stopMusic(){
 
-backgroundMusic.pause();
-
-backgroundMusic.currentTime = 0;
+    backgroundMusic.pause();
+    backgroundMusic.currentTime = 0;
 
 }
+
 
 function playBeep(freq,duration){
 
