@@ -21,21 +21,20 @@ document.getElementById('hudTime')
 .innerText = timeLeft;
 
 if(timeLeft <= 0){
+    clearInterval(timer);
 
-clearInterval(timer);
+    document.querySelectorAll('.answer-btn')
+        .forEach(btn => btn.disabled = true);
 
-removeScore();
+    wrongAnswers++;
 
-showWrongEffect();
+    removeScore();
+    showWrongEffect();
+    updateRanking();
 
-updateRanking();
-
-setTimeout(()=>{
-
-generateQuestion();
-
-},500);
-
+    setTimeout(()=>{
+        generateQuestion();
+    },500);
 }
 
 },1000);
