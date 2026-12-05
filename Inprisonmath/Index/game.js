@@ -69,11 +69,13 @@ if(!gameActive) return;
 
 if(rounds >= maxRounds){
 
-clearInterval(timer);
+    gameActive = false;
 
-showFinalScreen();
+    clearInterval(timer);
+    clearTimeout(questionTimeout);
 
-return;
+    showFinalScreen();
+    return;
 
 }
 
@@ -215,6 +217,8 @@ startTimer();
 
 function checkAnswer(answer, clickedButton){
 
+if(!gameActive) return;
+
 clearInterval(timer);
 
 const buttons =
@@ -257,9 +261,11 @@ showWrongEffect();
 
 updateRanking();
 
-setTimeout(()=>{
+questionTimeout = setTimeout(()=>{
 
-generateQuestion();
+    if(gameActive){
+        generateQuestion();
+    }
 
 },1000);
 
