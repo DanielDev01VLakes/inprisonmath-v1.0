@@ -306,17 +306,31 @@ startMenuMusic();
 
 function showAchievements(accuracy, bestScore){
 
-document.getElementById('teacherSummary')
-.innerHTML = `
 
-<strong>Resumo para o professor:</strong>
+const summary = document.getElementById(
+    'teacherSummary'
+);
 
-<br>
+summary.textContent = '';
 
-O aluno ${player} finalizou a partida com ${points} pontos,
-${correctAnswers} acertos, ${wrongAnswers} erros e aproveitamento de ${accuracy}%.
+const heading = document.createElement('strong');
 
-`;
+heading.textContent = 'Resumo para o professor:';
+
+summary.appendChild(heading);
+
+summary.appendChild(
+    document.createElement('br')
+);
+
+summary.appendChild(
+    document.createTextNode(
+        `O aluno ${player} finalizou a partida com ` +
+        `${points} pontos, ${correctAnswers} acertos, ` +
+        `${wrongAnswers} erros e aproveitamento de ${accuracy}%.`
+    )
+);
+
 
 const box =
 document.getElementById('achievementsBox');
