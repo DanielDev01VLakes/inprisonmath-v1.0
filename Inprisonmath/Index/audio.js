@@ -18,19 +18,25 @@ menuMusic.volume = 0.30;
 
 backgroundMusic.volume = 0.25;
 
-function startMenuMusic(){
+function startMusic(){
 
-if(!soundEnabled) return;
+    if(!soundEnabled) return;
 
-backgroundMusic.pause();
+    menuMusic.pause();
+    menuMusic.currentTime = 0;
 
-backgroundMusic.currentTime = 0;
+    const savedVolume =
+        localStorage.getItem('inprisonVolume');
 
-menuMusic.play()
-.catch(()=>{});
+    backgroundMusic.volume =
+        savedVolume !== null
+        ? Number(savedVolume) / 100
+        : 0.25;
+
+    backgroundMusic.play()
+        .catch(()=>{});
 
 }
-
 function stopMenuMusic(){
 
 menuMusic.pause();
