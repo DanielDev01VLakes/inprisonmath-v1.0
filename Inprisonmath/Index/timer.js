@@ -32,10 +32,13 @@ if(timeLeft <= 0){
     showWrongEffect();
     updateRanking();
 
-    setTimeout(()=>{
+    questionTimeout = setTimeout(()=>{
+
+    if(gameActive){
         generateQuestion();
-    },500);
-}
+    }
+
+},500);
 
 },1000);
 
