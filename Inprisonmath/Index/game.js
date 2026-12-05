@@ -49,6 +49,9 @@ function startGame(){
     document.getElementById('hudPoints')
         .innerText = points;
 
+    clearTimeout(questionTimeout);
+    gameActive = true;
+
     updateRanking();
 
     generateQuestion();
