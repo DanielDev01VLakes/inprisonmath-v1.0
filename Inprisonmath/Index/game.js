@@ -65,6 +65,8 @@ function startGame(){
 
 function generateQuestion(){
 
+if(!gameActive) return;
+
 if(rounds >= maxRounds){
 
 clearInterval(timer);
