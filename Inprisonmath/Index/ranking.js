@@ -1,32 +1,36 @@
 function updateRanking(){
 
-const rankingList =
-document.getElementById('rankingList');
+    const rankingList =
+        document.getElementById('rankingList');
 
-let rankTitle = '🥉 Iniciante';
+    let rankTitle = '🥉 Iniciante';
 
-if(points >= 800){
+    if(points >= 800){
+        rankTitle = '🥇 Elite Inprison';
+    }
+    else if(points >= 500){
+        rankTitle = '🥈 Avançado';
+    }
+    else if(points >= 250){
+        rankTitle = '🏅 Aprendiz';
+    }
 
-rankTitle = '🥇 Elite Inprison';
+    rankingList.innerHTML = '';
 
-}
-else if(points >= 500){
+    const item = document.createElement('div');
+    item.className = 'rank-item';
 
-rankTitle = '🥈 Avançado';
+    const title = document.createElement('strong');
+    title.textContent = rankTitle;
 
-}
-else if(points >= 250){
+    const playerInfo = document.createElement('span');
 
-rankTitle = '🏅 Aprendiz';
+    playerInfo.textContent =
+        `${player || 'Jogador'} — ${points} pontos`;
 
-}
+    item.appendChild(title);
+    item.appendChild(document.createElement('br'));
+    item.appendChild(playerInfo);
 
-rankingList.innerHTML = `
-<div class="rank-item">
-<strong>${rankTitle}</strong>
-<br>
-${player || 'Jogador'} — ${points} pontos
-</div>
-`;
-
+    rankingList.appendChild(item);
 }
