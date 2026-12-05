@@ -668,3 +668,77 @@ color:#cbd5e1;
 width:100%;
 margin-bottom:0;
 }
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media screen and (max-width: 768px){
+
+    *{
+        box-sizing: border-box;
+    }
+
+    body{
+        margin: 0;
+        padding: 15px;
+        display: block;
+    }
+
+    .main-layout{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        gap: 15px;
+    }
+
+    .container{
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        padding: 20px;
+    }
+
+    .title{
+        font-size: clamp(24px, 7vw, 40px);
+        overflow-wrap: anywhere;
+    }
+
+    .subtitle{
+        font-size: 14px;
+    }
+
+    .settings{
+        grid-template-columns: 1fr;
+    }
+
+    #playerName{
+        width: 100%;
+        min-width: 0;
+    }
+
+    #answersBox{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .answer-btn{
+        width: 100%;
+    }
+
+    #questionBox{
+        font-size: 20px;
+        overflow-wrap: anywhere;
+    }
+
+    #rankingList{
+        width: 100%;
+        overflow-wrap: anywhere;
+    }
+
+}
+
