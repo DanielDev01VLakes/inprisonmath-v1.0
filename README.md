@@ -246,7 +246,7 @@ python -m http.server 8000
 Open the following address in your browser:
 
 ```text
-http://localhost:8000/Index.html
+http://localhost:8000/index.html
 ```
 
 Alternatively, use the Live Server extension
