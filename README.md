@@ -310,32 +310,77 @@ development objectives.
 
 ## Development Roadmap
 
-### Version 1.1 - Stability
 
-- [x] Fix timeout and scoring inconsistencies.
-- [x] Improve player input validation.
-- [x] Fix audio asset paths.
-- [ ] Improve game state management.
-- [ ] Improve responsive layouts.
-- [ ] Add automated tests.
+## Quality Assurance
 
-### Version 1.2 - Multiplayer
+InPrisonMath v1.1.0 successfully completed its planned
+manual quality assurance process.
 
-- [ ] Integrate Firebase Realtime Database.
-- [ ] Implement room creation and joining.
-- [ ] Synchronize questions between players.
-- [ ] Implement real-time multiplayer rankings.
-- [ ] Configure secure database access.
-- [ ] Implement player authentication.
+| Metric | Result |
+|---|---|
+| Total test cases | 20 |
+| Passed | 20 |
+| Failed | 0 |
+| Pending | 0 |
+| Pass rate | 100% |
+| Testing date | December 5, 2026 |
 
-### Version 2.0 - Educational Expansion
+### Validated Features
 
-- [ ] Add new mathematical operations.
-- [ ] Expand the question library.
-- [ ] Create a teacher dashboard.
-- [ ] Implement classroom management.
-- [ ] Improve educational analytics.
-- [ ] Deploy a public web version.
+- Gameplay and scoring
+- Player input validation
+- Timer and game transitions
+- TXT export and clipboard
+- Audio management
+- Local storage persistence
+- Browser console validation
+- Responsive design using browser emulation
+
+Automated testing and physical mobile device testing
+are planned for future releases.
+
+
+### v1.1.0 — Stability & User Experience
+
+- [x] Gameplay stability
+- [x] Input validation
+- [x] Security improvements
+- [x] Audio management
+- [x] Responsive design
+- [x] Accessibility improvements
+- [x] Standardized reports
+- [x] Quality assurance (20/20)
+- [x] Professional documentation
+- [x] Changelog
+- [ ] Official GitHub release
+- [ ] GitHub Pages deployment
+
+### v1.2.0 — Multiplayer Update
+
+- [ ] Firebase integration
+- [ ] Online game rooms
+- [ ] Real-time synchronization
+- [ ] Global leaderboard
+- [ ] Automated testing
+
+### v1.3.0 — Educational Expansion
+
+- [ ] New mathematical operations
+- [ ] Advanced difficulty levels
+- [ ] Enhanced teacher reports
+- [ ] Student performance dashboard
+
+### v2.0.0 — Educational Platform
+
+- [ ] User authentication
+- [ ] Student and teacher accounts
+- [ ] Cloud-based statistics
+- [ ] Classroom management
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for the complete
+version history.
 
 ## Academic Context
 
