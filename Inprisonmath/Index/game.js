@@ -57,7 +57,7 @@ updateRanking();
 
 generateQuestion();
 
-stopMenuMusic
+stopMenuMusic();
 
 startMusic();
 
