@@ -297,16 +297,18 @@ Multiplayer synchronization, shared rankings
 and secure player authentication remain
 development objectives.
 
+
 ## Known Limitations
 
-- Multiplayer is not integrated into the
-  current application interface.
-- Audio playback may be affected by browser
-  autoplay policies and asset path differences.
-- Automated tests are not currently included.
-- Mobile layouts require further validation.
-- Player input handling requires security
-  improvements.
+- The current playable version is single-player.
+- Multiplayer functionality remains experimental.
+- Player statistics are stored locally in the browser.
+- Global online rankings are not yet available.
+- Audio playback depends on browser autoplay policies.
+- Responsive design has been validated through browser emulation.
+- Physical mobile device testing is not yet confirmed.
+- Automated test coverage is not yet available.
+- Firebase security rules require validation before multiplayer deployment.
 
 
 ## Quality Assurance
