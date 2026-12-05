@@ -4,6 +4,8 @@ let rounds = 0;
 let maxRounds = 15;
 let correctAnswers = 0;
 let wrongAnswers = 0;
+let gameActive = false;
+let questionTimeout = null;
 
 function startGame(){
 
