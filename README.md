@@ -1,2 +1,2 @@
 # inprisonmath-v1.0
-# INPRISONMATH v1.0  ## Sobre o projeto InprisonMath é um jogo educacional desenvolvido com HTML, CSS e JavaScript com foco no ensino de matemática e inglês de forma interativa e competitiva.  O projeto foi criado para transformar o ambiente escolar em uma experiência semelhante a plataformas de quiz competitivas, incentivando aprendizado
+# INPRISONMATH v1.0  ## About the project InprisonMath is an educational game developed using HTML, CSS, and JavaScript, focused on teaching mathematics and English in an interactive and competitive way. The project was created to transform the school environment into an experience similar to competitive quiz platforms, encouraging learning.
