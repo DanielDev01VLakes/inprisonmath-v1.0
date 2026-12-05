@@ -301,7 +301,7 @@ updateRanking();
 
 stopMusic();
 
-startMenuMusic
+startMenuMusic();
 }
 
 function showAchievements(accuracy, bestScore){
