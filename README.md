@@ -177,7 +177,7 @@ inprisonmath-v1.0/
 |
 `-- Inprisonmath/
     `-- Index/
-        |-- Index.html
+        |-- index.html
         |-- style.css
         |-- game.js
         |-- audio.js
@@ -201,7 +201,7 @@ inprisonmath-v1.0/
 
 | File | Responsibility |
 |------|----------------|
-| Index.html | Application interface |
+| index.html | Application interface |
 | style.css | Styling and animations |
 | game.js | Game flow and question generation |
 | audio.js | Music and sound effects |
@@ -308,8 +308,6 @@ development objectives.
 - Player input handling requires security
   improvements.
 
-## Development Roadmap
-
 
 ## Quality Assurance
 
@@ -339,6 +337,7 @@ manual quality assurance process.
 Automated testing and physical mobile device testing
 are planned for future releases.
 
+## Development Roadmap
 
 ### v1.1.0 — Stability & User Experience
 
