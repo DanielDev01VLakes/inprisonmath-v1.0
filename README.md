@@ -300,8 +300,6 @@ development objectives.
 
 - Multiplayer is not integrated into the
   current application interface.
-- Expired questions are not currently counted
-  as incorrect answers in performance reports.
 - Audio playback may be affected by browser
   autoplay policies and asset path differences.
 - Automated tests are not currently included.
@@ -313,9 +311,9 @@ development objectives.
 
 ### Version 1.1 - Stability
 
-- [ ] Fix timeout and scoring inconsistencies.
-- [ ] Improve player input validation.
-- [ ] Fix audio asset paths.
+- [x] Fix timeout and scoring inconsistencies.
+- [x] Improve player input validation.
+- [x] Fix audio asset paths.
 - [ ] Improve game state management.
 - [ ] Improve responsive layouts.
 - [ ] Add automated tests.
